@@ -8,6 +8,7 @@ This is the docking station for some of my thoughts, where I have initiated with
 - Remove Nth Node from the end in the given List Node.
 - Merge K  sorted List into Single Sorted List.
 - Validates the Sudoko Puzzle.
+- Number K closest Points to the origin(0,0).
 
 
 
