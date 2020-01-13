@@ -6,5 +6,7 @@ This is the docking station for some of my thoughts, where I have initiated with
 - Search Insert Position in given sorted Array.
 - Removed Duplicates from the given sorted array.
 - Remove Nth Node from the end in the given List Node.
+- Merge K  sorted List into Single Sorted List.
 
-Rest coming soon...
+
+Rest coming soon :) 
