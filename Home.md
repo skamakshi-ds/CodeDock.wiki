@@ -1,6 +1,6 @@
 Welcome to the CodeDock wiki!
 
-This is the docking station for some of my thoughts, where I have initiated with some basic helper functions used in day-to-day data manipulations (#ForCode : https://github.com/skamakshi-ds/CodeDock).
+This is the docking station for some of my thoughts, where I have initiated with development of some basic helper functions used in day-to-day Data Manipulations (#ForCode : https://github.com/skamakshi-ds/CodeDock).
 
 - Display Each Digit of any positive integer from starting.
 - Search Insert Position in given sorted Array.
