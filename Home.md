@@ -1,6 +1,6 @@
 Welcome to the CodeDock wiki!
 
-This is the docking station for some of my thoughts, where I have initiated with some basic helper functions used in day-to-day data manipulations.
+This is the docking station for some of my thoughts, where I have initiated with some basic helper functions used in day-to-day data manipulations (#ForCode : https://github.com/skamakshi-ds/CodeDock).
 
 - Display Each Digit of any positive integer from starting.
 - Search Insert Position in given sorted Array.
@@ -8,6 +8,7 @@ This is the docking station for some of my thoughts, where I have initiated with
 - Remove Nth Node from the end in the given List Node.
 - Merge K  sorted List into Single Sorted List.
 - Validates the Sudoko Puzzle.
+
 
 
 Rest coming soon :) 
