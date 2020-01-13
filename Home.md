@@ -4,5 +4,6 @@ This is the docking station for some of my thoughts, where I have initiated with
 
 - Display Each Digit of any positive integer from starting.
 - Search Insert Position in given sorted Array.
+- Removed Duplicates from the given sorted array.
 
 Rest coming soon...
